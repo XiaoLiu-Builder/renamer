@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "renamer"
+version = "0.1.0"
+description = "Safe batch file renaming with a dry-run by default, rule-based and conflict-aware."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["rename", "batch", "files", "cli", "dry-run", "automation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Filesystems",
+]
+dependencies = []
+
+[project.scripts]
+renamer = "renamer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
